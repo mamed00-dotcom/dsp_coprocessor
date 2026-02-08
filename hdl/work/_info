@@ -1,0 +1,62 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\mamed\Desktop\dsp_coprocessor\hdl
+vdsp_top
+!i10b 1
+Z1 !s100 J=EoBod`FFR]LFLk9AQoD3
+Z2 IzV<?<oaePW^K[W5Z1^bc=3
+Z3 V][nCLG>G1Io3>1Ua`UHUV0
+Z4 dC:\Users\mamed\Desktop\dsp_coprocessor\hdl
+Z5 w1767357042
+Z6 8dsp_top.v
+Z7 Fdsp_top.v
+L0 3
+Z8 OV;L;10.1d;51
+r1
+!s85 0
+31
+Z9 !s108 1770124179.110000
+Z10 !s107 param.vh|tb_top.v|fir_core.v|dsp_top.v|
+Z11 !s90 dsp_top.v|fir_core.v|tb_top.v|
+!s101 -O0
+o-O0
+vfir_core
+!i10b 1
+Z12 !s100 DOYnj;5R3_ddec=6[[3Ib0
+Z13 IP^4z3_m=PoJM9_m@P:?mc0
+Z14 V81<_DQZ?ZeL7^go`eF<iI3
+R4
+Z15 w1767368403
+Z16 8fir_core.v
+Z17 Ffir_core.v
+L0 3
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!s101 -O0
+o-O0
+vtb_top
+!i10b 1
+Z18 !s100 =kZ8ml4@_Q8mX]o28<fWB3
+Z19 IEadW^OR4BS[IbbQQNeIh<0
+Z20 V[LcaLh[SJXomY3Ki^RaI?1
+R4
+Z21 w1770123598
+Z22 8tb_top.v
+Z23 Ftb_top.v
+L0 4
+R8
+r1
+!s85 0
+31
+R9
+R10
+R11
+!s101 -O0
+o-O0

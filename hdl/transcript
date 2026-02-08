@@ -1,0 +1,32 @@
+# vlib work 
+# ** Warning: (vlib-34) Library already exists at "work".
+# 
+#  vlog dsp_top.v fir_core.v tb_top.v 
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module dsp_top
+# -- Compiling module fir_core
+# -- Compiling module tb_top
+# 
+# Top level modules:
+# 	tb_top
+#  vsim tb_top 
+# vsim tb_top 
+# Loading work.tb_top
+# Loading work.dsp_top
+# Loading work.fir_core
+#  run -all 
+# [TB] Starting test: n_inputs=256, NUM_TAPS=16
+# [TB] Coefficients loaded
+# [TB] Operation started
+# [TB] Captured 64 outputs so far...
+# [TB] Captured 128 outputs so far...
+# [TB] Captured 192 outputs so far...
+# [TB] All 256 inputs streamed
+# [TB] Waiting for FIR pipeline to drain (26 cycles)...
+# [TB] Captured 256 outputs so far...
+# [TB] Waiting for 256 outputs (timeout in 544 cycles)...
+# 
+# ✓ SUCCESS: Captured all 256 outputs
+# 
+# ** Note: $finish    : tb_top.v(139)
+#    Time: 6125 ns  Iteration: 1  Instance: /tb_top

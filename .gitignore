@@ -1,0 +1,18 @@
+# Quartus build artifacts
+hdl/db/
+hdl/output_files/
+hdl/simulation/
+hdl/incremental_db/
+
+# Backup files
+*.bak
+
+# Generated files
+cpp/*.o
+cpp/*.ilk
+cpp/*.exe
+
+# IDE
+.vscode/
+*.swp
+*.swo
